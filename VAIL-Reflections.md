@@ -1,5 +1,3 @@
-# VAIL Reflections
-
 ## 2/8/2021
 
 I hope to learn more about Python, and more specifically using Python for machine learning and AI.
