@@ -20,4 +20,4 @@ Today, I learned about deep learning and neural networks. Deep learning implicit
 
 To understand how DL works, one must understand neurons and neural networks. A neural network can comprise of neurons, synapses and weights, and a bias. There are different neural networks for different applications, but Convolutional neural networks are the bread and butter of today. It is the most used and is designed by image convolution. 
 
-A problem I wanted to originally solve for my hackathon was a translater for sign language. Therefore, I found a dataset for sign language here: [https://github.com/HealthHackAu2018/auslan-alphabet-images](https://github.com/HealthHackAu2018/auslan-alphabet-images)
+A problem I wanted to originally solve for my hackathon was a translater for sign language. Therefore, I found a dataset for sign language here: [https://github.com/HealthHackAu2018/auslan-alphabet-images](https://github.com/HealthHackAu2018/auslan-alphabet-images). For this problem, we can apply a YOLO algorithm for object detection to identify the sign language, and use that data in congruence with our dataset to translate. 
