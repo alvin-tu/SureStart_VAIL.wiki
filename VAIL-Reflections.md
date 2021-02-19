@@ -29,3 +29,21 @@ Today, I learned about biases. In general, there are many types of biases, and I
 To visualize this, we played a game. In the game, I had to "hire" people based on their skills. As someone who is personally trying to get hired, I valued ambition and skills more than anything. Unbeknownst to myself, I was actually biased in picking candidates. I actually picked more orange candidates than blue ones. In the end, the game proceeds to use AI to pick candidates to hire. Some concepts utilized are prediction algorithms based on large datasets. In this case, a Google dataset was used along with my hiring patterns to make predictions on what a "good" candidate to hire is. 
 
 In the real world, a good example of biased machine learning models is facial recognition for a specific trait. The specific trait could be, as presented in the slides, homosexuality. When looking for these types of traits, it is VERY subjective what a homosexual person would look like (and also offensive...), so the machine learning model would be biased from what a human would think.   
+
+## 2/17/2021
+
+Today, I went into more detail on CNN Architecture. I about fully connected layers in convolutional neural networks. A CNN is different from a fully connected neural network as the classic architecture of neural networks is inefficient in computer vision. Image inputs would require WAY too many connections. On the other hand, CNN's recognize that an image is composed of smaller elements that can be parsed for specific outputs. What I mean by this is that they can take inputs into a pooling/convolution mechanism to output single vectors of values, each representing a probability that a certain feature could belong to (belong to in this case means belonging to a label i.e. fur may be labeled to mammal). In this way, CNN's specialize in image classification. 
+
+Fully connected layers take the end result of the convolution/pooling process and reaches an image classification decision. There are several types of layers:
+
+* Convolutional Layer: a filter that passes over the image, scanning a few pixels at a time and predicting the label mentioned previously.
+
+* Pooling Layer: Simplifies information from convolutional layer while maintaining most important info 
+
+* Full connected input layer: Takes output and "flattens" them into a single vector that will be used for input in the next step
+
+* First fully connected layer: takes the inputs and applies a weight to predict
+
+* Fully connected output layer: gives a probability for each label
+
+These layers work together to process an image into simplified information, which is then used as an input where a weight is applied to it for a prediction. After, the final labels have their probabilities (basically how high of a chance the prediction is correct) processed. 
