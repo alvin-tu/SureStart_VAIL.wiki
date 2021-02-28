@@ -47,3 +47,9 @@ Fully connected layers take the end result of the convolution/pooling process an
 * Fully connected output layer: gives a probability for each label
 
 These layers work together to process an image into simplified information, which is then used as an input where a weight is applied to it for a prediction. After, the final labels have their probabilities (basically how high of a chance the prediction is correct) processed. 
+
+## 2/23/21
+
+Today, I learned how to choose an activation function for deep learning. There are different activation functions. For example, there are linear, exponential, rectified linear and variations, logistic, and hyperbolic tangent. Activation functions are a key part of neural network designs. They define how the weighted sum of the input is transformed into an output from a node or nodes in a layer of the network. A network can contain three layers: an input, hidden, and output layer. Hidden layers receive input from another layer. The output layer is the layer in a neural network model that directly outputs a prediction.
+
+The advantage of using ReLu activation is that it avoids and rectifies vanishing gradient problems. In addition, it is much simpler computational-wise versus the other activation functions. 
